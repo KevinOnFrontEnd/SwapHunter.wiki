@@ -5,5 +5,4 @@ SwapHunter is a small PoC tool for processing chia offer files using TibetSwap.i
 - Create Offers in xch for a pair using chia wallet RPC api
 
 # Work In Progress
-- Interactive console that allows for offers to be made in xch for a token pair. (2023-05-27)
 - Headless Mode (pre configured criteria in appsettings.json on what will trigger a swap) - Logic TBC
