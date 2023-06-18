@@ -1,4 +1,4 @@
-SwapHunter is a small PoC tool for processing chia offer files using TibetSwap.io - it is intended to help see new tokens listed on the AMM and post offers either in a headless or interactive way. 
+SwapHunter is a small tool for processing chia offer files using TibetSwap.io - it is intended to help see new tokens listed on the AMM and post offers either in a headless or interactive way. 
 
 # What can it currently do?
 - Interact with all of tibetswaps SWAP API (get token pairs, post offers & get quotes for a pair)
